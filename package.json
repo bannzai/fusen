@@ -15,9 +15,9 @@
     "test:e2e": "playwright test -c e2e/playwright.config.ts"
   },
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
-    "@types/node": "^22.0.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
     "@vscode/test-electron": "^3.1.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
